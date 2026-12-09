@@ -1771,9 +1771,9 @@
     <property name="httpServerPort" value="80" type="Integer" editable="true" />
     <property name="sendUDPBroadcast" value="false" type="Boolean" editable="true" />
     <property name="TaskRevision" value="CT-42-03-001" type="String" editable="false" />
-    <property name="LUTHost" value="10.25.0.232" type="String" editable="true" />
+    <property name="LUTHost" value="127.0.0.1" type="String" editable="true" />
     <property name="LUTPort" value="23456" type="Integer" editable="true" />
-    <property name="ODRHost" value="10.25.0.232" type="String" editable="true" />
+    <property name="ODRHost" value="127.0.0.1" type="String" editable="true" />
     <property name="ODRPort" value="23456" type="Integer" editable="true" />
     <property name="imageHost" value="http://YOUR-IMAGE-SERVER-HERE/" type="String" editable="true" />
     <property name="SaveState" value="true" type="Boolean" editable="true" />
@@ -1791,4 +1791,3 @@
   </deviceSettings>
   <rnpFiles />
 </voiceApplicationConfig>
-

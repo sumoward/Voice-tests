@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+[Tt]humbs.db
+
+# VoiceArtisan output and simulator state
+*.vad
+*.vat
+/temp/*.pkl
+
+# Eclipse workspace metadata (not project settings)
+/.metadata/
