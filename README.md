@@ -68,3 +68,14 @@ VAD/VAT builds, bytecode, and simulator state are ignored. If you need to
 inspect an original export, it remains in the repository's history (for
 example, `git show 281efe8:export/Dalefarm3.vad > Dalefarm3.vad`). Treat the
 old packages as historical snapshots, not current builds or deployment inputs.
+
+## Documentation
+
+- [Wiki seed pages](wiki/Home.md) in this repository (to be published to the GitHub wiki)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
